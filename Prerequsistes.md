@@ -18,22 +18,22 @@ I already have jdk installed on my system
 - **Maven**: [Install Maven](https://maven.apache.org/install.html)
 
 Downloaded maven zip file locally from https://dlcdn.apache.org/maven/maven-3/3.9.4/binaries/apache-maven-3.9.4-bin.zip
-unzipped it 
+* unzipped it 
 
 <img width="972" alt="Screenshot 2023-09-17 at 9 39 54 PM" src="https://github.com/mano444/Local-3Tier-Deployment/assets/66671306/0e3d094a-de1e-492c-a869-304f423827bc">
 
 Go to the path and follow below commands 
- mv apache-maven-3.9.4  /usr/local/bin 
-cd /usr/local/bin/apache-maven-3.9.4/
-sudo chmod +x .
-mvn --version
-(then mvn works everywhere locally ) 
+*  mv apache-maven-3.9.4  /usr/local/bin 
+* cd /usr/local/bin/apache-maven-3.9.4/
+* sudo chmod +x .
+* mvn --version
+* (then mvn works everywhere locally ) 
 
 - **Application Server (e.g., Tomcat)**: [Install Tomcat](http://tomcat.apache.org/)
- mv apache-maven-3.9.4  /usr/local/bin 
-cd /usr/local/bin/apache-tomcat-10.1.13/
-sudo chmod +x .
-tomcat --version
+*  mv apache-maven-3.9.4  /usr/local/bin 
+* cd /usr/local/bin/apache-tomcat-10.1.13/
+* sudo chmod +x .
+* tomcat --version
 
 <img width="896" alt="Screenshot 2023-09-17 at 11 47 50 PM" src="https://github.com/mano444/Local-3Tier-Deployment/assets/66671306/65659c71-8bf2-4334-9e83-d657b022b4bf">
 
