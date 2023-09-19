@@ -43,4 +43,17 @@ run ./startup.sh and you would see default apache page in http://localhost:8080/
 
 - **Database Server (e.g., MySQL)**: [Install MySQL](https://dev.mysql.com/downloads/installer/)
 
+* Follow instructions to download mysql, remember root pwd created at this stage( we need to use it to interact with mysql in terminal) 
+* check sql service is running or not 
+* check mysql --version , connect to sql with root pwd created 
+
+*  export PATH="/usr/local/mysql/bin:$PATH"
+* launchctl list | grep mysql        
+*  % mysql --version                         
+
+
+<img width="896" alt="Screenshot 2023-09-18 at 9 18 00 PM" src="https://github.com/mano444/Local-3Tier-Deployment/assets/66671306/d55b4431-444c-40f7-ad44-3a18213aee74">
+
+
+
 
